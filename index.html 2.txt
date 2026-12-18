@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+   <title>Food restaurant</title>
+   </head>
+   <body bgcolour="lightorange">
+    <center>
+      <h1>foodie resturant</h1>
+      <h2>our food menu</h2>
+      
+       
+       <h3>pizza-199rs</h3>
+       <button>order now button</button>
+       <h4>thank you</h4>
+       </center>
+       </body>
+       <?html>
