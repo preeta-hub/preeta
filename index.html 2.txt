@@ -7,6 +7,10 @@
     <center>
       <h1>foodie resturant</h1>
       <h2>our food menu</h2>
+ <img src="pizza"
+     alt="black yellow pizza"
+    width="200"
+    heigth="200">
       
        
        <h3>pizza-199rs</h3>
